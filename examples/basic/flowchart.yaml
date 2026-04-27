@@ -1,0 +1,31 @@
+type: flowchart
+title: Basic Flowchart Example
+nodes:
+  - id: start
+    type: circle
+    label: Start
+  - id: process
+    type: rect
+    label: Process Data
+  - id: check
+    type: diamond
+    label: OK?
+  - id: done
+    type: pill
+    label: Done
+  - id: retry
+    type: rect
+    label: Retry
+edges:
+  - from: start
+    to: process
+  - from: process
+    to: check
+  - from: check
+    to: done
+    label: "Yes"
+  - from: check
+    to: retry
+    label: "No"
+  - from: retry
+    to: process

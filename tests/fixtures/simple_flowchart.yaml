@@ -1,0 +1,29 @@
+type: flowchart
+title: User Login Flow
+nodes:
+  - id: start
+    type: circle
+    label: Start
+  - id: input
+    type: rect
+    label: Enter Credentials
+  - id: check
+    type: diamond
+    label: Valid?
+  - id: success
+    type: pill
+    label: Dashboard
+  - id: error
+    type: rect
+    label: Show Error
+edges:
+  - from: start
+    to: input
+  - from: input
+    to: check
+  - from: check
+    to: success
+    label: "Yes"
+  - from: check
+    to: error
+    label: "No"

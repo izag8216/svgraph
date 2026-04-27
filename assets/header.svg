@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="50%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#24243e"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#00d4aa"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+
+  <!-- Grid pattern background -->
+  <g stroke="#ffffff" stroke-width="0.3" opacity="0.08">
+    <line x1="0" y1="50" x2="1200" y2="50"/>
+    <line x1="0" y1="100" x2="1200" y2="100"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="250" x2="1200" y2="250"/>
+    <line x1="100" y1="0" x2="100" y2="300"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="300" y1="0" x2="300" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="500" y1="0" x2="500" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="700" y1="0" x2="700" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="900" y1="0" x2="900" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+    <line x1="1100" y1="0" x2="1100" y2="300"/>
+  </g>
+
+  <!-- Left side: diagram elements flowing into code -->
+  <!-- Node 1: rect -->
+  <rect x="120" y="105" width="90" height="45" rx="6" fill="none" stroke="#4facfe" stroke-width="2" filter="url(#glow)"/>
+  <text x="165" y="132" text-anchor="middle" fill="#4facfe" font-family="monospace" font-size="11">rect</text>
+
+  <!-- Arrow -->
+  <line x1="215" y1="127" x2="255" y2="127" stroke="#00d4aa" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Node 2: diamond -->
+  <polygon points="310,90 355,127 310,164 265,127" fill="none" stroke="#f093fb" stroke-width="2" filter="url(#glow)"/>
+  <text x="310" y="131" text-anchor="middle" fill="#f093fb" font-family="monospace" font-size="11">diamond</text>
+
+  <!-- Arrow -->
+  <line x1="360" y1="127" x2="400" y2="127" stroke="#00d4aa" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Node 3: circle -->
+  <circle cx="445" cy="127" r="28" fill="none" stroke="#feca57" stroke-width="2" filter="url(#glow)"/>
+  <text x="445" y="131" text-anchor="middle" fill="#feca57" font-family="monospace" font-size="11">circle</text>
+
+  <!-- Bracket / code symbol -->
+  <text x="510" y="145" fill="#a0a0b0" font-family="monospace" font-size="48" opacity="0.4">{ }</text>
+
+  <!-- Center title -->
+  <text x="600" y="145" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-2">svgraph</text>
+
+  <!-- Right side: sequence diagram representation -->
+  <!-- Lifeline 1 -->
+  <rect x="770" y="95" width="80" height="32" rx="4" fill="none" stroke="#4facfe" stroke-width="1.5" opacity="0.6"/>
+  <text x="810" y="115" text-anchor="middle" fill="#4facfe" font-family="monospace" font-size="9">Alice</text>
+  <line x1="810" y1="127" x2="810" y2="180" stroke="#4facfe" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+
+  <!-- Lifeline 2 -->
+  <rect x="900" y="95" width="80" height="32" rx="4" fill="none" stroke="#f093fb" stroke-width="1.5" opacity="0.6"/>
+  <text x="940" y="115" text-anchor="middle" fill="#f093fb" font-family="monospace" font-size="9">Bob</text>
+  <line x1="940" y1="127" x2="940" y2="180" stroke="#f093fb" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+
+  <!-- Message arrow -->
+  <line x1="810" y1="150" x2="940" y2="150" stroke="#00d4aa" stroke-width="1.5" marker-end="url(#arr)" opacity="0.7"/>
+  <text x="875" y="142" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="8" opacity="0.8">hello()</text>
+
+  <!-- Subtitle -->
+  <text x="600" y="195" text-anchor="middle" fill="#a0a0c0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="1">YAML / JSON to SVG Diagram Generator</text>
+
+  <!-- Bottom accent line -->
+  <line x1="400" y1="235" x2="800" y2="235" stroke="#00d4aa" stroke-width="1" opacity="0.5"/>
+  <circle cx="400" cy="235" r="3" fill="#00d4aa" opacity="0.8"/>
+  <circle cx="800" cy="235" r="3" fill="#00d4aa" opacity="0.8"/>
+</svg>

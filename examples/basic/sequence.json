@@ -1,0 +1,15 @@
+{
+  "type": "sequence",
+  "title": "Basic Sequence Example",
+  "participants": [
+    {"id": "browser", "label": "Browser"},
+    {"id": "app", "label": "App Server"},
+    {"id": "db", "label": "Database"}
+  ],
+  "messages": [
+    {"from": "browser", "to": "app", "label": "GET /api/data", "type": "solid"},
+    {"from": "app", "to": "db", "label": "SELECT * FROM data", "type": "solid"},
+    {"from": "db", "to": "app", "label": "Result set", "type": "dashed"},
+    {"from": "app", "to": "browser", "label": "JSON response", "type": "solid"}
+  ]
+}

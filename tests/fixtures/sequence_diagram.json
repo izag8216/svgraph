@@ -1,0 +1,15 @@
+{
+  "type": "sequence",
+  "title": "OAuth Flow",
+  "participants": [
+    {"id": "client", "label": "Client App"},
+    {"id": "server", "label": "Auth Server"},
+    {"id": "db", "label": "Database"}
+  ],
+  "messages": [
+    {"from": "client", "to": "server", "label": "POST /token", "type": "solid"},
+    {"from": "server", "to": "db", "label": "Validate credentials", "type": "solid"},
+    {"from": "db", "to": "server", "label": "User data", "type": "dashed"},
+    {"from": "server", "to": "client", "label": "Access token", "type": "solid"}
+  ]
+}
